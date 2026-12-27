@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry, I answered you out loud in the kitchen, my fridge hummed "
-    "back, and I accepted its blessing and made tea to celebrate."
+    "Sorry, I answered you out loud, my fridge hummed back, and I "
+    "accepted its blessing and made tea."
 )
 
 
